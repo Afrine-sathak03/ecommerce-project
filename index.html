@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="ShopEase - Modern e-commerce product catalog with a responsive and user-friendly shopping experience."
+    >
+
+    <meta
+        name="keywords"
+        content="ecommerce, online store, products, shopping, product catalog"
+    >
+
+    <meta name="author" content="Afrine Sadakathulla">
+
+    <title>ShopEase | E-Commerce Product Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <div class="logo">
+                <a href="#home" data-route="home">ShopEase</a>
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="#home" data-route="home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#products" data-route="products">Products</a>
+                </li>
+
+                <li>
+                    <a href="#cart" data-route="cart">
+                        Cart
+                        <span id="cartCount">0</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="app" class="main-content">
+
+        <!-- Home Section -->
+        <section id="home" class="page-section">
+
+            <div class="hero">
+
+                <div class="hero-content">
+
+                    <p class="hero-label">WELCOME TO SHOPEASE</p>
+
+                    <h1>
+                        Find Products You'll Love
+                    </h1>
+
+                    <p>
+                        Discover quality products at affordable prices.
+                        Browse our collection and find something perfect for you.
+                    </p>
+
+                    <a href="#products" data-route="products" class="btn">
+                        Shop Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <section class="features">
+
+                <article class="feature-card">
+                    <h2>Quality Products</h2>
+                    <p>
+                        Carefully selected products for your everyday needs.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h2>Easy Shopping</h2>
+                    <p>
+                        Browse, search and add your favorite products to cart.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h2>Responsive Design</h2>
+                    <p>
+                        Enjoy a smooth shopping experience on any device.
+                    </p>
+                </article>
+
+            </section>
+
+        </section>
+
+
+        <!-- Products Section -->
+        <section id="products" class="page-section hidden">
+
+            <div class="section-heading">
+
+                <p class="hero-label">OUR COLLECTION</p>
+
+                <h1>Products</h1>
+
+                <p>
+                    Explore our latest products.
+                </p>
+
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="product-controls">
+
+                <label for="searchInput" class="sr-only">
+                    Search products
+                </label>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search products..."
+                    aria-label="Search products"
+                >
+
+                <label for="categoryFilter" class="sr-only">
+                    Filter by category
+                </label>
+
+                <select
+                    id="categoryFilter"
+                    aria-label="Filter products by category"
+                >
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+
+            </div>
+
+            <!-- Products -->
+            <div
+                id="productGrid"
+                class="product-grid"
+                aria-live="polite"
+            ></div>
+
+        </section>
+
+
+        <!-- Product Details Section -->
+        <section id="product-details" class="page-section hidden">
+
+            <div id="productDetails"></div>
+
+        </section>
+
+
+        <!-- Cart Section -->
+        <section id="cart" class="page-section hidden">
+
+            <div class="section-heading">
+
+                <p class="hero-label">YOUR SHOPPING CART</p>
+
+                <h1>Shopping Cart</h1>
+
+            </div>
+
+            <div id="cartItems"></div>
+
+            <div id="cartSummary" class="cart-summary"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <h2>ShopEase</h2>
+
+            <p>
+                A modern e-commerce product catalog built with HTML, CSS and JavaScript.
+            </p>
+
+            <p>
+                &copy; 2026 Afrine Sadakathulla. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>
